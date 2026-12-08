@@ -1,12 +1,10 @@
-# 🚗 Sabry – Head Motion Controlled Car
+# Head Motion Controlled Car
 
-And that's how **𝑺𝒂𝒃𝒓𝒚**, our Head-Motion-Controlled Car, came to life! ❤️
-
-Sabry is a wireless robotic car controlled by head movements using an MPU6050 sensor and NRF24L01 wireless communication. It also features ultrasonic obstacle detection, automatic reversing, and a fire detection alarm system.
+Wireless robotic car controlled by head movements using an MPU6050 sensor and NRF24L01 wireless communication. It also features ultrasonic obstacle detection, automatic reversing, and a fire detection alarm system.
 
 ## ⚙️ System Architecture
 
-Sabry consists of two main units:
+it of two main units:
 
 ### 1. Master Unit – Head Controller 🎮
 
@@ -86,6 +84,4 @@ To develop a hands-free robotic vehicle that combines motion sensing, wireless c
 
 ---
 
-**Made with ❤️, teamwork, and countless debugging sessions!**
-
-### Meet Sabry – Control the car with your head, not your hands! 🚗
+### Control the car with your head, not your hands! 🚗
